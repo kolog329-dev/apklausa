@@ -1,0 +1,1 @@
+function pateikti() {    document.getElementById("rezultatas").textContent =        "Ačiū, kad dalyvavote apklausoje! ";}
